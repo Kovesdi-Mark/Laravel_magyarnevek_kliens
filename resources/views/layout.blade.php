@@ -13,7 +13,7 @@
             <a class="navbar-brand" href="#">Magyar nevek</a>
             <ul class="navbar-nav flex-row gap-3">
                 <li class="nav-item">
-                    <a class="nav-link active" href="{{ route('welcome')) }}">Home</a>
+                    <a class="nav-link active" href="{{ route('names.index') }}">Home</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="#">Nevek listája</a>
@@ -25,6 +25,7 @@
         </div>
     </nav>  
 
+    @yield('content')
     
 </body>
 </html>
